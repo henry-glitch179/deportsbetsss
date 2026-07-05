@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BetSoc7 - Apuestas Deportivas Premium</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Encabezado Premium -->
+    <header class="header">
+        <div class="header-top">
+            <div class="header-info">
+                <p><i class="fas fa-users"></i> Usuarios Activos: <span id="usuarios-activos">12,847</span></p>
+                <p><i class="fas fa-chart-line"></i> Apuestas Hoy: <span id="apuestas-hoy">$2.3M</span></p>
+            </div>
+        </div>
+        
+        <div class="header-content">
+            <div class="logo-container">
+                <h1 class="logo">
+                    <span class="logo-icon">🎰</span> BetSoc7 <span class="logo-badge">PREMIUM</span>
+                </h1>
+                <p class="tagline">La plataforma de apuestas deportivas número 1</p>
+            </div>
+            
+            <nav class="nav-header">
+                <a href="#inicio" class="nav-link"><i class="fas fa-home"></i> Inicio</a>
+                <a href="#ligas" class="nav-link"><i class="fas fa-futbol"></i> Ligas</a>
+                <a href="#apuestas" class="nav-link"><i class="fas fa-list"></i> Apuestas</a>
+                <a href="#pronosticos" class="nav-link"><i class="fas fa-brain"></i> Pronósticos</a>
+                <a href="#pago" class="nav-link"><i class="fas fa-credit-card"></i> Depositar</a>
+                <button class="btn-login"><i class="fas fa-user"></i> Login</button>
+            </nav>
+        </div>
+        
+        <div class="live-ticker">
+            <span class="ticker-label">EN VIVO</span>
+            <div class="ticker-content">
+                <div class="ticker-item">Real Madrid 2-1 Barcelona</div>
+                <div class="ticker-item">Manchester 0-1 Liverpool</div>
+                <div class="ticker-item">Juventus 1-0 Inter</div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Sección de Ligas de Fútbol -->
+    <section id="ligas" class="section-ligas">
+        <div class="section-header">
+            <h2><i class="fas fa-globe"></i> Ligas de Fútbol Internacionales</h2>
+            <p class="subtitle">Explora las mejores ligas del mundo y coloca tus apuestas</p>
+        </div>
+        
+        <div class="ligas-container">
+            <!-- España - La Liga -->
+            <a href="ligas/espana.html" target="_blank" class="liga-button premium" data-liga="La Liga" style="background-image: url('data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><defs><linearGradient id=%22grad%22 x1=%220%25%22 y1=%220%25%22 x2=%22100%25%22 y2=%22100%25%22><stop offset=%220%25%22 style=%22stop-color:%23dc241f;stop-opacity:1%22 /><stop offset=%22100%25%22 style=%22stop-color:%23ff9500;stop-opacity:1%22 /></linearGradient></defs><rect fill=%22url(%23grad)%22 width=%22100%22 height=%22100%22/><text x=%2250%22 y=%2255%22 font-size=%2250%22 fill=%22white%22 text-anchor=%22middle%22 dominant-baseline=%22middle%22 font-weight=%22bold%22>⚽</text></svg>')">
+                <div class="liga-overlay">
+                    <div class="liga-flag">🇪🇸</div>
+                    <h3>La Liga</h3>
+                    <p>España</p>
+                    <span class="liga-badges">
+                        <span class="badge">20 Equipos</span>
+                        <span class="badge">38 Jornadas</span>
+                    </span>
+                </div>
+            </a>
+            
+            <!-- Italia - Serie A -->
+            <a href="ligas/italia.html" target="_blank" class="liga-button premium" data-liga="Serie A" style="background-image: url('data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><defs><linearGradient id=%22grad2%22 x1=%220%25%22 y1=%220%25%22 x2=%22100%25%22 y2=%22100%25%22><stop offset=%220%25%22 style=%22stop-color:%23009246;stop-opacity:1%22 /><stop offset=%22100%25%22 style=%22stop-color:%23ce2b37;stop-opacity:1%22 /></linearGradient></defs><rect fill=%22url(%23grad2)%22 width=%22100%22 height=%22100%22/><text x=%2250%22 y=%2255%22 font-size=%2250%22 fill=%22white%22 text-anchor=%22middle%22 dominant-baseline=%22middle%22 font-weight=%22bold%22>⚽</text></svg>')">
+                <div class="liga-overlay">
+                    <div class="liga-flag">🇮🇹</div>
+                    <h3>Serie A</h3>
+                    <p>Italia</p>
+                    <span class="liga-badges">
+                        <span class="badge">20 Equipos</span>
+                        <span class="badge">38 Jornadas</span>
+                    </span>
+                </div>
+            </a>
+
+            <!-- Alemania - Bundesliga -->
+            <a href="ligas/alemania.html" target="_blank" class="liga-button premium" data-liga="Bundesliga" style="background-image: url('data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><defs><linearGradient id=%22grad3%22 x1=%220%25%22 y1=%220%25%22 x2=%22100%25%22 y2=%22100%25%22><stop offset=%220%25%22 style=%22stop-color:%23000000;stop-opacity:1%22 /><stop offset=%22100%25%22 style=%22stop-color:%23c4122e;stop-opacity:1%22 /></linearGradient></defs><rect fill=%22url(%23grad3)%22 width=%22100%22 height=%22100%22/><text x=%2250%22 y=%2255%22 font-size=%2250%22 fill=%22white%22 text-anchor=%22middle%22 dominant-baseline=%22middle%22 font-weight=%22bold%22>⚽</text></svg>')">
+                <div class="liga-overlay">
+                    <div class="liga-flag">🇩🇪</div>
+                    <h3>Bundesliga</h3>
+                    <p>Alemania</p>
+                    <span class="liga-badges">
+                        <span class="badge">18 Equipos</span>
+                        <span class="badge">34 Jornadas</span>
+                    </span>
+                </div>
+            </a>
+
+            <!-- Francia - Ligue 1 -->
+            <a href="ligas/francia.html" target="_blank" class="liga-button premium" data-liga="Ligue 1" style="background-image: url('data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><defs><linearGradient id=%22grad4%22 x1=%220%25%22 y1=%220%25%22 x2=%22100%25%22 y2=%22100%25%22><stop offset=%220%25%22 style=%22stop-color:%230066cc;stop-opacity:1%22 /><stop offset=%22100%25%22 style=%22stop-color:%23ffffff;stop-opacity:1%22 /></linearGradient></defs><rect fill=%22url(%23grad4)%22 width=%22100%22 height=%22100%22/><text x=%2250%22 y=%2255%22 font-size=%2250%22 fill=%22white%22 text-anchor=%22middle%22 dominant-baseline=%22middle%22 font-weight=%22bold%22>⚽</text></svg>')">
+                <div class="liga-overlay">
+                    <div class="liga-flag">🇫🇷</div>
+                    <h3>Ligue 1</h3>
+                    <p>Francia</p>
+                    <span class="liga-badges">
+                        <span class="badge">18 Equipos</span>
+                        <span class="badge">34 Jornadas</span>
+                    </span>
+                </div>
+            </a>
+
+            <!-- Inglaterra - Premier League -->
+            <a href="ligas/inglaterra.html" target="_blank" class="liga-button premium" data-liga="Premier League" style="background-image: url('data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><defs><linearGradient id=%22grad5%22 x1=%220%25%22 y1=%220%25%22 x2=%22100%25%22 y2=%22100%25%22><stop offset=%220%25%22 style=%22stop-color:%23003399;stop-opacity:1%22 /><stop offset=%22100%25%22 style=%22stop-color:%23ffcc00;stop-opacity:1%22 /></linearGradient></defs><rect fill=%22url(%23grad5)%22 width=%22100%22 height=%22100%22/><text x=%2250%22 y=%2255%22 font-size=%2250%22 fill=%22white%22 text-anchor=%22middle%22 dominant-baseline=%22middle%22 font-weight=%22bold%22>⚽</text></svg>')">
+                <div class="liga-overlay">
+                    <div class="liga-flag">🇬🇧</div>
+                    <h3>Premier League</h3>
+                    <p>Inglaterra</p>
+                    <span class="liga-badges">
+                        <span class="badge">20 Equipos</span>
+                        <span class="badge">38 Jornadas</span>
+                    </span>
+                </div>
+            </a>
+
+            <!-- Argentina - Superliga -->
+            <a href="ligas/argentina.html" target="_blank" class="liga-button premium" data-liga="Superliga" style="background-image: url('data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><defs><linearGradient id=%22grad6%22 x1=%220%25%22 y1=%220%25%22 x2=%22100%25%22 y2=%22100%25%22><stop offset=%220%25%22 style=%22stop-color:%23009bd3;stop-opacity:1%22 /><stop offset=%22100%25%22 style=%22stop-color:%23ffffff;stop-opacity:1%22 /></linearGradient></defs><rect fill=%22url(%23grad6)%22 width=%22100%22 height=%22100%22/><text x=%2250%22 y=%2255%22 font-size=%2250%22 fill=%22white%22 text-anchor=%22middle%22 dominant-baseline=%22middle%22 font-weight=%22bold%22>⚽</text></svg>')">
+                <div class="liga-overlay">
+                    <div class="liga-flag">🇦🇷</div>
+                    <h3>Superliga</h3>
+                    <p>Argentina</p>
+                    <span class="liga-badges">
+                        <span class="badge">28 Equipos</span>
+                        <span class="badge">Variantes</span>
+                    </span>
+                </div>
+            </a>
+
+            <!-- Brasil - Série A -->
+            <a href="ligas/brasil.html" target="_blank" class="liga-button premium" data-liga="Série A" style="background-image: url('data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><defs><linearGradient id=%22grad7%22 x1=%220%25%22 y1=%220%25%22 x2=%22100%25%22 y2=%22100%25%22><stop offset=%220%25%22 style=%22stop-color:%23ffd700;stop-opacity:1%22 /><stop offset=%22100%25%22 style=%22stop-color:%23228b22;stop-opacity:1%22 /></linearGradient></defs><rect fill=%22url(%23grad7)%22 width=%22100%22 height=%22100%22/><text x=%2250%22 y=%2255%22 font-size=%2250%22 fill=%22white%22 text-anchor=%22middle%22 dominant-baseline=%22middle%22 font-weight=%22bold%22>⚽</text></svg>')">
+                <div class="liga-overlay">
+                    <div class="liga-flag">🇧🇷</div>
+                    <h3>Série A</h3>
+                    <p>Brasil</p>
+                    <span class="liga-badges">
+                        <span class="badge">20 Equipos</span>
+                        <span class="badge">38 Jornadas</span>
+                    </span>
+                </div>
+            </a>
+
+            <!-- Mexico - Liga MX -->
+            <a href="ligas/mexico.html" target="_blank" class="liga-button premium" data-liga="Liga MX" style="background-image: url('data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><defs><linearGradient id=%22grad8%22 x1=%220%25%22 y1=%220%25%22 x2=%22100%25%22 y2=%22100%25%22><stop offset=%220%25%22 style=%22stop-color:%23228b22;stop-opacity:1%22 /><stop offset=%22100%25%22 style=%22stop-color:%23ffd700;stop-opacity:1%22 /></linearGradient></defs><rect fill=%22url(%23grad8)%22 width=%22100%22 height=%22100%22/><text x=%2250%22 y=%2255%22 font-size=%2250%22 fill=%22white%22 text-anchor=%22middle%22 dominant-baseline=%22middle%22 font-weight=%22bold%22>⚽</text></svg>')">
+                <div class="liga-overlay">
+                    <div class="liga-flag">🇲🇽</div>
+                    <h3>Liga MX</h3>
+                    <p>México</p>
+                    <span class="liga-badges">
+                        <span class="badge">18 Equipos</span>
+                        <span class="badge">34 Jornadas</span>
+                    </span>
+                </div>
+            </a>
+        </div>
+    </section>
+
+    <!-- Sección de Apuestas en Vivo -->
+    <section id="apuestas" class="section-apuestas">
+        <h2>Apuestas en Vivo</h2>
+        <p class="subtitle">Próximos partidos y en juego</p>
+        <div class="apuestas-container" id="apuestas-container">
+            <div class="loading">Cargando apuestas...</div>
+        </div>
+    </section>
+
+    <!-- Sección de Pronósticos -->
+    <section id="pronosticos" class="section-pronosticos">
+        <h2>Pronósticos de Expertos</h2>
+        <p class="subtitle">Predicciones profesionales para tus apuestas</p>
+        <div class="pronosticos-container" id="pronosticos-container">
+            <div class="loading">Cargando pronósticos...</div>
+        </div>
+    </section>
+
+    <!-- Sección de Pago -->
+    <section id="pago" class="section-pago">
+        <h2>Procesar Pago</h2>
+        <div class="pago-container">
+            <form class="payment-form" id="payment-form">
+                <div class="form-group">
+                    <label for="nombre">Nombre Completo</label>
+                    <input type="text" id="nombre" name="nombre" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Correo Electrónico</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="monto">Monto a Depositar ($)</label>
+                    <input type="number" id="monto" name="monto" min="10" step="0.01" required>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="titular">Titular de la Tarjeta</label>
+                        <input type="text" id="titular" name="titular" placeholder="Juan Pérez" required>
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="tarjeta">Número de Tarjeta</label>
+                        <input type="text" id="tarjeta" name="tarjeta" placeholder="4532 1234 5678 9010" maxlength="19" required>
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="expiracion">Fecha de Expiración</label>
+                        <input type="text" id="expiracion" name="expiracion" placeholder="MM/AA" maxlength="5" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="cvv">CVV</label>
+                        <input type="text" id="cvv" name="cvv" placeholder="123" maxlength="4" required>
+                    </div>
+                </div>
+
+                <button type="submit" class="btn-pagar">Realizar Depósito</button>
+                <p class="disclaimer">Tu información está protegida con encriptación SSL</p>
+            </form>
+        </div>
+    </section>
+
+    <!-- Sección de Patrocinadores -->
+    <section class="section-patrocinadores">
+        <h2>Nuestros Patrocinadores</h2>
+        <div class="patrocinadores-container">
+            <div class="sponsor">
+                <div class="sponsor-logo">Nike</div>
+                <p>Equipamiento Deportivo</p>
+            </div>
+            <div class="sponsor">
+                <div class="sponsor-logo">Adidas</div>
+                <p>Ropa y Accesorios</p>
+            </div>
+            <div class="sponsor">
+                <div class="sponsor-logo">EA Sports</div>
+                <p>Videojuegos</p>
+            </div>
+            <div class="sponsor">
+                <div class="sponsor-logo">Puma</div>
+                <p>Deportes y Fitness</p>
+            </div>
+            <div class="sponsor">
+                <div class="sponsor-logo">PlayStation</div>
+                <p>Consolas y Juegos</p>
+            </div>
+            <div class="sponsor">
+                <div class="sponsor-logo">ESPN+</div>
+                <p>Transmisión en Vivo</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>&copy; 2024 BetSoc7. Todos los derechos reservados. | Juega responsablemente</p>
+        <p>Términos de Servicio | Privacidad | Contacto</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,977 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+:root {
+    --primary: #ff6b6b;
+    --secondary: #ffd93d;
+    --dark: #0a0a0f;
+    --darker: #1a1a2e;
+    --accent: #4ecdc4;
+    --text: #ffffff;
+    --text-dim: #bbb;
+}
+
+body {
+    font-family: 'Inter', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #0a0a0f 0%, #1a1a2e 50%, #16213e 100%);
+    color: var(--text);
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+
+/* ============ HEADER PREMIUM ============ */
+.header {
+    background: linear-gradient(180deg, rgba(10,10,15,0.95) 0%, rgba(26,26,46,0.9) 100%);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid rgba(255, 107, 107, 0.2);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.5);
+}
+
+.header-top {
+    background: linear-gradient(90deg, rgba(255,107,107,0.1) 0%, rgba(255,217,61,0.1) 100%);
+    padding: 10px 0;
+    border-bottom: 1px solid rgba(255,255,255,0.05);
+}
+
+.header-info {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+    display: flex;
+    gap: 30px;
+    font-size: 0.9rem;
+}
+
+.header-info p {
+    color: var(--secondary);
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.header-info span {
+    color: var(--text);
+    font-weight: bold;
+}
+
+.header-content {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 15px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+}
+
+.logo-container {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.logo {
+    font-size: 2.2rem;
+    font-weight: 900;
+    background: linear-gradient(135deg, #ff6b6b 0%, #ffd93d 50%, #4ecdc4 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    letter-spacing: -1px;
+}
+
+.logo-icon {
+    font-size: 1.8rem;
+}
+
+.logo-badge {
+    font-size: 0.7rem;
+    background: linear-gradient(135deg, #ff6b6b, #ffd93d);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    text-transform: uppercase;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.tagline {
+    font-size: 0.8rem;
+    color: var(--text-dim);
+    font-weight: 500;
+}
+
+.nav-header {
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.nav-link {
+    color: var(--text-dim);
+    text-decoration: none;
+    font-weight: 600;
+    padding: 8px 16px;
+    border-radius: 6px;
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 0.95rem;
+}
+
+.nav-link:hover {
+    background: rgba(255, 107, 107, 0.2);
+    color: var(--primary);
+    transform: translateY(-2px);
+}
+
+.btn-login {
+    background: linear-gradient(135deg, var(--primary), var(--secondary));
+    color: #000;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 6px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.btn-login:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 25px rgba(255, 107, 107, 0.3);
+}
+
+.live-ticker {
+    background: rgba(255, 107, 107, 0.1);
+    padding: 12px;
+    border-top: 1px solid rgba(255, 107, 107, 0.2);
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.ticker-label {
+    background: var(--primary);
+    color: #000;
+    padding: 5px 12px;
+    border-radius: 4px;
+    font-weight: bold;
+    font-size: 0.8rem;
+    animation: pulse 1.5s infinite;
+    white-space: nowrap;
+}
+
+.ticker-content {
+    display: flex;
+    gap: 30px;
+    animation: scroll 20s linear infinite;
+}
+
+.ticker-item {
+    white-space: nowrap;
+    color: var(--secondary);
+    font-weight: 600;
+    font-size: 0.9rem;
+}
+
+@keyframes scroll {
+    0% { transform: translateX(0); }
+    100% { transform: translateX(-100%); }
+}
+
+/* ============ SECCIONES GENERALES ============ */
+section {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 80px 20px;
+}
+
+.section-header {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+section h2 {
+    font-size: 3rem;
+    margin-bottom: 15px;
+    background: linear-gradient(135deg, #4ecdc4 0%, var(--secondary) 50%, var(--primary) 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    font-weight: 900;
+}
+
+.subtitle {
+    color: var(--text-dim);
+    font-size: 1.1rem;
+    font-weight: 500;
+}
+
+/* ============ SECCIÓN LIGAS PREMIUM ============ */
+.section-ligas {
+    background: linear-gradient(135deg, rgba(26,26,46,0.5) 0%, rgba(22,33,62,0.5) 100%);
+    border-bottom: 1px solid rgba(255,255,255,0.05);
+}
+
+.ligas-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+}
+
+.liga-button {
+    position: relative;
+    height: 280px;
+    border-radius: 15px;
+    overflow: hidden;
+    cursor: pointer;
+    text-decoration: none;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: flex-end;
+    transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+    border: 2px solid transparent;
+}
+
+.liga-button.premium {
+    position: relative;
+}
+
+.liga-button.premium::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(135deg, rgba(255,107,107,0.2) 0%, transparent 100%);
+    opacity: 0;
+    transition: opacity 0.4s ease;
+}
+
+.liga-button:hover {
+    transform: translateY(-15px) scale(1.05);
+    box-shadow: 0 20px 50px rgba(255, 107, 107, 0.4);
+    border-color: var(--primary);
+}
+
+.liga-button:hover::after {
+    opacity: 1;
+}
+
+.liga-button::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(180deg, rgba(0, 0, 0, 0.2) 0%, rgba(0, 0, 0, 0.7) 100%);
+    transition: all 0.4s ease;
+}
+
+.liga-button:hover::before {
+    background: linear-gradient(180deg, rgba(0, 0, 0, 0.3) 0%, rgba(0, 0, 0, 0.85) 100%);
+}
+
+.liga-overlay {
+    position: relative;
+    z-index: 2;
+    width: 100%;
+    padding: 30px 20px;
+    text-align: center;
+    transform: translateY(10px);
+    transition: all 0.4s ease;
+}
+
+.liga-button:hover .liga-overlay {
+    transform: translateY(0);
+}
+
+.liga-flag {
+    font-size: 3rem;
+    margin-bottom: 10px;
+    animation: float 3s ease-in-out infinite;
+}
+
+.liga-overlay h3 {
+    font-size: 2rem;
+    margin-bottom: 5px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.liga-overlay p {
+    font-size: 0.95rem;
+    color: var(--secondary);
+    margin-bottom: 12px;
+}
+
+.liga-badges {
+    display: flex;
+    gap: 8px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.badge {
+    background: rgba(255, 107, 107, 0.2);
+    padding: 5px 10px;
+    border-radius: 20px;
+    font-size: 0.75rem;
+    border: 1px solid rgba(255, 107, 107, 0.4);
+}
+
+@keyframes float {
+    0%, 100% { transform: translateY(0px); }
+    50% { transform: translateY(-10px); }
+}
+
+/* ============ SECCIÓN APUESTAS PREMIUM ============ */
+.section-apuestas {
+    background: linear-gradient(135deg, rgba(22,33,62,0.5) 0%, rgba(26,26,46,0.5) 100%);
+}
+
+.apuestas-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 25px;
+}
+
+.apuesta-card {
+    background: linear-gradient(135deg, rgba(26,26,46,0.8) 0%, rgba(22,33,62,0.8) 100%);
+    backdrop-filter: blur(10px);
+    border-left: 5px solid var(--primary);
+    border-radius: 12px;
+    padding: 25px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+    transition: all 0.4s ease;
+    cursor: pointer;
+    border: 1px solid rgba(255, 107, 107, 0.1);
+}
+
+.apuesta-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 40px rgba(255, 107, 107, 0.2);
+    background: linear-gradient(135deg, rgba(26,26,46,0.95) 0%, rgba(22,33,62,0.95) 100%);
+    border-color: rgba(255, 107, 107, 0.3);
+}
+
+.apuesta-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+    gap: 10px;
+}
+
+.apuesta-liga {
+    font-size: 0.85rem;
+    color: #000;
+    font-weight: 700;
+    background: var(--secondary);
+    padding: 6px 12px;
+    border-radius: 6px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.apuesta-estado {
+    font-size: 0.8rem;
+    padding: 6px 12px;
+    border-radius: 6px;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.apuesta-estado.en-vivo {
+    background: #ff6b6b;
+    color: #fff;
+    animation: pulse 1.5s infinite;
+}
+
+.apuesta-estado.proximo {
+    background: #4ecdc4;
+    color: #000;
+}
+
+.apuesta-equipos {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: 25px 0;
+    gap: 15px;
+}
+
+.equipo {
+    flex: 1;
+    text-align: center;
+}
+
+.equipo-logo {
+    font-size: 3.5rem;
+    margin-bottom: 8px;
+    transition: transform 0.3s ease;
+}
+
+.apuesta-card:hover .equipo-logo {
+    transform: scale(1.1);
+}
+
+.equipo-nombre {
+    font-weight: 700;
+    font-size: 0.95rem;
+    margin-bottom: 8px;
+    color: var(--text-dim);
+}
+
+.equipo-puntuacion {
+    font-size: 2rem;
+    color: var(--secondary);
+    font-weight: 900;
+}
+
+.vs {
+    color: #666;
+    font-weight: bold;
+    font-size: 0.9rem;
+}
+
+.apuesta-cuotas {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 12px;
+    margin: 20px 0;
+}
+
+.cuota {
+    background: linear-gradient(135deg, rgba(255, 107, 107, 0.1) 0%, rgba(255, 217, 61, 0.05) 100%);
+    padding: 14px;
+    border-radius: 8px;
+    text-align: center;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    border: 1.5px solid rgba(255, 107, 107, 0.2);
+}
+
+.cuota:hover {
+    background: linear-gradient(135deg, rgba(255, 107, 107, 0.2) 0%, rgba(255, 217, 61, 0.15) 100%);
+    border-color: var(--primary);
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(255, 107, 107, 0.2);
+}
+
+.cuota-label {
+    font-size: 0.75rem;
+    color: var(--text-dim);
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin-bottom: 5px;
+}
+
+.cuota-valor {
+    font-size: 1.4rem;
+    color: var(--secondary);
+    font-weight: 900;
+}
+
+.apuesta-hora {
+    font-size: 0.85rem;
+    color: #666;
+    margin-top: 15px;
+    padding-top: 15px;
+    border-top: 1px solid rgba(255,255,255,0.05);
+}
+
+.loading {
+    text-align: center;
+    padding: 60px 20px;
+    color: var(--text-dim);
+    font-size: 1.1rem;
+}
+
+/* ============ SECCIÓN PRONÓSTICOS PREMIUM ============ */
+.section-pronosticos {
+    background: linear-gradient(135deg, rgba(26,26,46,0.5) 0%, rgba(22,33,62,0.5) 100%);
+}
+
+.pronosticos-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 25px;
+}
+
+.pronostico-card {
+    background: linear-gradient(135deg, rgba(22,33,62,0.8) 0%, rgba(26,26,46,0.8) 100%);
+    backdrop-filter: blur(10px);
+    border-top: 4px solid var(--secondary);
+    border-radius: 12px;
+    padding: 28px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+    transition: all 0.4s ease;
+    border: 1px solid rgba(255, 217, 61, 0.1);
+}
+
+.pronostico-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 40px rgba(255, 217, 61, 0.2);
+    background: linear-gradient(135deg, rgba(22,33,62,0.95) 0%, rgba(26,26,46,0.95) 100%);
+}
+
+.pronostico-experto {
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+    gap: 15px;
+}
+
+.avatar {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, var(--primary) 0%, var(--secondary) 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    font-size: 1rem;
+    box-shadow: 0 5px 15px rgba(255, 107, 107, 0.3);
+    flex-shrink: 0;
+}
+
+.experto-info h4 {
+    margin-bottom: 5px;
+    color: var(--secondary);
+    font-size: 1rem;
+}
+
+.experto-info p {
+    font-size: 0.85rem;
+    color: #666;
+}
+
+.pronostico-texto {
+    margin: 20px 0;
+    line-height: 1.8;
+    color: var(--text-dim);
+    padding: 15px;
+    background: rgba(255, 107, 107, 0.05);
+    border-radius: 8px;
+    border-left: 3px solid var(--primary);
+}
+
+.pronostico-confianza {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-top: 15px;
+    border-top: 1px solid rgba(255,255,255,0.05);
+}
+
+.confianza-label {
+    font-size: 0.9rem;
+    color: var(--text-dim);
+    font-weight: 600;
+}
+
+.confianza-porcentaje {
+    background: linear-gradient(90deg, var(--primary) 0%, var(--secondary) 100%);
+    padding: 8px 16px;
+    border-radius: 20px;
+    font-weight: bold;
+    font-size: 0.95rem;
+    color: #000;
+    box-shadow: 0 5px 15px rgba(255, 107, 107, 0.2);
+}
+
+/* ============ SECCIÓN PAGO PREMIUM ============ */
+.section-pago {
+    background: linear-gradient(135deg, rgba(22,33,62,0.5) 0%, rgba(26,26,46,0.5) 100%);
+}
+
+.pago-container {
+    max-width: 550px;
+    margin: 0 auto;
+}
+
+.payment-form {
+    background: linear-gradient(135deg, rgba(22,33,62,0.9) 0%, rgba(26,26,46,0.9) 100%);
+    backdrop-filter: blur(10px);
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.5);
+    border: 1px solid rgba(255, 107, 107, 0.2);
+}
+
+.form-group {
+    margin-bottom: 25px;
+}
+
+.form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+label {
+    display: block;
+    margin-bottom: 10px;
+    font-weight: 700;
+    color: var(--secondary);
+    font-size: 0.95rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+input {
+    width: 100%;
+    padding: 14px;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1.5px solid rgba(255, 255, 255, 0.1);
+    border-radius: 8px;
+    color: #fff;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+    font-weight: 500;
+}
+
+input:focus {
+    outline: none;
+    background: rgba(255, 255, 255, 0.08);
+    border-color: var(--primary);
+    box-shadow: 0 0 15px rgba(255, 107, 107, 0.3);
+}
+
+input::placeholder {
+    color: #555;
+}
+
+.btn-pagar {
+    width: 100%;
+    padding: 16px;
+    background: linear-gradient(135deg, var(--primary) 0%, var(--secondary) 100%);
+    border: none;
+    border-radius: 8px;
+    color: #000;
+    font-size: 1.1rem;
+    font-weight: 900;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    margin-top: 25px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    box-shadow: 0 10px 25px rgba(255, 107, 107, 0.3);
+}
+
+.btn-pagar:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 15px 40px rgba(255, 107, 107, 0.4);
+}
+
+.btn-pagar:active {
+    transform: translateY(-1px);
+}
+
+.disclaimer {
+    font-size: 0.85rem;
+    color: #666;
+    text-align: center;
+    margin-top: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+}
+
+/* ============ SECCIÓN PATROCINADORES PREMIUM ============ */
+.section-patrocinadores {
+    background: linear-gradient(135deg, rgba(26,26,46,0.5) 0%, rgba(22,33,62,0.5) 100%);
+}
+
+.patrocinadores-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+    gap: 20px;
+}
+
+.sponsor {
+    background: linear-gradient(135deg, rgba(255, 107, 107, 0.08) 0%, rgba(255, 217, 61, 0.08) 100%);
+    padding: 35px 25px;
+    border-radius: 12px;
+    text-align: center;
+    transition: all 0.4s ease;
+    border: 1.5px solid rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(10px);
+}
+
+.sponsor:hover {
+    transform: translateY(-10px);
+    background: linear-gradient(135deg, rgba(255, 107, 107, 0.15) 0%, rgba(255, 217, 61, 0.15) 100%);
+    border-color: var(--primary);
+    box-shadow: 0 15px 35px rgba(255, 107, 107, 0.2);
+}
+
+.sponsor-logo {
+    font-size: 2rem;
+    font-weight: 900;
+    background: linear-gradient(135deg, var(--primary) 0%, var(--secondary) 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    margin-bottom: 12px;
+    letter-spacing: -1px;
+}
+
+.sponsor p {
+    font-size: 0.9rem;
+    color: var(--text-dim);
+    font-weight: 500;
+}
+
+/* ============ FOOTER PREMIUM ============ */
+.footer {
+    background: linear-gradient(135deg, #0a0a0f 0%, #1a1a2e 100%);
+    padding: 40px 20px;
+    text-align: center;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.footer p {
+    margin: 10px 0;
+    font-size: 0.9rem;
+    color: #888;
+}
+
+.footer a {
+    color: var(--primary);
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.footer a:hover {
+    color: var(--secondary);
+    text-decoration: underline;
+}
+
+/* ============ ANIMACIONES ============ */
+@keyframes pulse {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.7; }
+}
+
+@keyframes slideInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+section {
+    animation: slideInUp 0.6s ease-out;
+}
+
+/* ============ RESPONSIVE ============ */
+@media (max-width: 1024px) {
+    section h2 {
+        font-size: 2.3rem;
+    }
+
+    .header-content {
+        gap: 20px;
+    }
+
+    .ligas-container {
+        grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    }
+
+    .form-row {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 768px) {
+    .logo {
+        font-size: 1.8rem;
+    }
+
+    .header-content {
+        flex-direction: column;
+        gap: 15px;
+        padding: 10px 20px;
+    }
+
+    .nav-header {
+        flex-direction: column;
+        gap: 0.8rem;
+        width: 100%;
+    }
+
+    .nav-link {
+        justify-content: center;
+    }
+
+    .btn-login {
+        width: 100%;
+        justify-content: center;
+    }
+
+    section {
+        padding: 50px 15px;
+    }
+
+    section h2 {
+        font-size: 1.8rem;
+    }
+
+    .ligas-container,
+    .apuestas-container,
+    .pronosticos-container {
+        grid-template-columns: 1fr;
+    }
+
+    .patrocinadores-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .header-info {
+        flex-direction: column;
+        gap: 15px;
+        font-size: 0.8rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .logo {
+        font-size: 1.5rem;
+    }
+
+    .header-content {
+        padding: 10px 15px;
+    }
+
+    section {
+        padding: 40px 15px;
+    }
+
+    section h2 {
+        font-size: 1.5rem;
+    }
+
+    .liga-button {
+        height: 240px;
+    }
+
+    .sponsor p {
+        font-size: 0.8rem;
+    }
+
+    .patrocinadores-container {
+        grid-template-columns: 1fr;
+    }
+
+    .live-ticker {
+        font-size: 0.8rem;
+        gap: 10px;
+    }
+}
+
+/* ============ NOTIFICACIONES ============ */
+.notificacion {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    padding: 16px 24px;
+    border-radius: 10px;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    backdrop-filter: blur(10px);
+    z-index: 2000;
+    animation: slideInNotif 0.4s ease-out;
+    opacity: 0;
+    transform: translateX(400px);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+.notificacion.show {
+    opacity: 1;
+    transform: translateX(0);
+}
+
+.notif-success {
+    background: linear-gradient(135deg, rgba(78, 205, 196, 0.9) 0%, rgba(76, 175, 140, 0.9) 100%);
+    border: 1px solid rgba(78, 205, 196, 0.5);
+    color: #fff;
+}
+
+.notif-error {
+    background: linear-gradient(135deg, rgba(255, 107, 107, 0.9) 0%, rgba(240, 80, 80, 0.9) 100%);
+    border: 1px solid rgba(255, 107, 107, 0.5);
+    color: #fff;
+}
+
+.notif-info {
+    background: linear-gradient(135deg, rgba(100, 150, 255, 0.9) 0%, rgba(80, 130, 255, 0.9) 100%);
+    border: 1px solid rgba(100, 150, 255, 0.5);
+    color: #fff;
+}
+
+@keyframes slideInNotif {
+    from {
+        opacity: 0;
+        transform: translateX(400px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes slideOutNotif {
+    from {
+        opacity: 1;
+        transform: translateX(0);
+    }
+    to {
+        opacity: 0;
+        transform: translateX(400px);
+    }
+}
+
+@media (max-width: 600px) {
+    .notificacion {
+        bottom: 20px;
+        right: 20px;
+        left: 20px;
+    }
+}
+
